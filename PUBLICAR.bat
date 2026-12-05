@@ -21,4 +21,9 @@ if errorlevel 1 (
   exit /b 1
 )
 echo.
+choice /c SN /m "Subir tambien los mods de A.D.V al servidor de DatHost"
+if errorlevel 2 goto fin
+"%J%" herramientas\SubirServidor.java
+:fin
+echo.
 pause

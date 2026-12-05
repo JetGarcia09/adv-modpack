@@ -59,6 +59,21 @@ A partir de ahí, **cada vez que abran el juego** se actualiza solo.
    **Push origin**.
 4. Listo. GitHub tarda unos minutos en publicarlo (hasta ~10 por la caché). Los jugadores lo reciben al abrir el juego.
 
+## C2. Subir los mods al servidor (DatHost)
+
+`SUBIR_SERVIDOR.bat` (o contestar **S** al final de `PUBLICAR.bat`) sube al servidor **solo tus adv*.jar**: si el
+servidor ya tiene ese archivo no hace nada; si no, sube el nuevo y borra la versión vieja de ese mismo mod. **No toca
+`config/`, el mundo, `server.properties` ni los demás mods.** Al final pregunta si reinicia el servidor (los mods nuevos
+solo cargan al reiniciar; reiniciar saca a los que estén jugando).
+
+La primera vez pide el **correo de DatHost** y el **ID del servidor** (en DatHost abre el servidor: es lo que va después de
+`/servers/` en la dirección del navegador) y los guarda en `herramientas\servidor.properties`, que **no se sube a
+GitHub**. La **contraseña** se pide cada vez y no se guarda. Si tus mods en el servidor no están en `mods/`, cambia
+`carpeta_mods` en ese archivo.
+
+**La primera vez**, revisa en el administrador de archivos de DatHost que en `mods/` no haya copias de tus mods con un
+nombre distinto (p. ej. renombradas a mano): el programa solo reconoce `advcore-…jar`, `advstuff-…jar`, etc.
+
 ## D. Problemas típicos
 
 - **`PUBLICAR.bat` dice que no encuentra Java**: usa el mismo PC donde compilas (ahí ya hay Java 21), o instala
