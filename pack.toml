@@ -1,0 +1,13 @@
+name = "A.D.V III"
+author = "Dairon"
+version = "2026.12.04-2044"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "e5ecdba3de2d739c99e6f79089307a25e8f7ccb06a4a28cb9a7b67b4683f4861"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"

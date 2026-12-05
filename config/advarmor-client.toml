@@ -1,0 +1,4 @@
+#Ver la armadura del pecho en tus brazos en primera persona (con la mano vacía).
+brazos_armadura = true
+#Con A.D.V Stuff: ver la manga del Traje de expedición cuando lo llevas puesto.
+manga_traje = true

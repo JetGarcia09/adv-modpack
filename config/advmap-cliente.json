@@ -1,0 +1,7 @@
+{
+  "minimapa_visible": false,
+  "waypoints_visibles": true,
+  "tamano_minimapa": 100,
+  "bloques_por_pixel": 1.0,
+  "sombreado_profundidad": true
+}

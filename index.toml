@@ -1,0 +1,233 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/advarmor-client.toml"
+hash = "ac3b792b6950827567aada2d0bb4644888969a283f04a7e8c96ce70811ac8dd9"
+preserve = true
+
+[[files]]
+file = "config/advmap-cliente.json"
+hash = "1a37ed1d00783e892f06cfa67cfacb9214259bbbb613746a77a172228d3c3a5e"
+preserve = true
+
+[[files]]
+file = "config/advmap.json"
+hash = "02e802894d2a133b06e4b1f8fa7f483b33c70648096d11015e9beac4b283f47d"
+preserve = true
+
+[[files]]
+file = "config/bobby.conf"
+hash = "fce659cc919b639145d6592e889eabeb6da733a3db1dd304eb83c17488d5c51f"
+preserve = true
+
+[[files]]
+file = "config/chat_heads.json5"
+hash = "e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503"
+preserve = true
+
+[[files]]
+file = "config/cwb.json"
+hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
+preserve = true
+
+[[files]]
+file = "config/fml.toml"
+hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
+preserve = true
+
+[[files]]
+file = "config/highlighter.toml"
+hash = "8fe25a06991fb387c08663b895898691e0bdbadf4139f6d81748a20372ff32c8"
+preserve = true
+
+[[files]]
+file = "config/immersive-hotbar.json5"
+hash = "e4c3ad4ce3123a56fc729e5a68c5a640adc6bb0fd275b8042fcea34d05af3f14"
+preserve = true
+
+[[files]]
+file = "config/immersiveui.yaml"
+hash = "2abb8702e36e2745284cb4337508d9e2305ff7bf1d6eebe23bf05de75b3acff6"
+preserve = true
+
+[[files]]
+file = "config/neoforge-client.toml"
+hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
+preserve = true
+
+[[files]]
+file = "config/neoforge-common.toml"
+hash = "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73"
+preserve = true
+
+[[files]]
+file = "config/neoforge-server.toml"
+hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
+preserve = true
+
+[[files]]
+file = "config/particlerain/config.json"
+hash = "f1c49e7af4604001394994b16139cff2523f95539830f3ba9464c198e404456c"
+preserve = true
+
+[[files]]
+file = "config/pickupnotifier/pickupnotifier-client.toml"
+hash = "079be54b7b6059b2864b3ed140dc1e20219589f6afba32dc4ff203c981ea6a4e"
+preserve = true
+
+[[files]]
+file = "config/pickupnotifier/pickupnotifier-server.toml"
+hash = "f307605d2e9622fcb9290a02a28c37febfe87676faebe600899c339c1f9453e4"
+preserve = true
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+preserve = true
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
+preserve = true
+
+[[files]]
+file = "config/transition.json"
+hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
+preserve = true
+
+[[files]]
+file = "config/trender.json"
+hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
+preserve = true
+
+[[files]]
+file = "config/waveycapes.json"
+hash = "1da99d26f48e54631db80aecf731bd0e107a4e6e92db46964491bf0bb104f13e"
+preserve = true
+
+[[files]]
+file = "config/yacl.json5"
+hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+preserve = true
+
+[[files]]
+file = "mods/advarmor-0.1.3.jar"
+hash = "658a94683ab08d26723397313d4a6d8abefa84fd704f72aa2ad1b30e7f6ae9fe"
+
+[[files]]
+file = "mods/advbank-0.1.2.jar"
+hash = "4081f8aca0337fc503a4a153895173a1962559257cd04cdef6814ad293dceaa5"
+
+[[files]]
+file = "mods/advcore-1.11.4.jar"
+hash = "68a084abdec8f71ac7a908ee83fe82aa6d31916f3026497740821cdece688282"
+
+[[files]]
+file = "mods/advhearts-0.6.2.jar"
+hash = "2e1d6c96b3d6fc9d1e1469041623ff07ce7b4e9bc5240bad7e4a8c258a51f3f7"
+
+[[files]]
+file = "mods/advlog-0.16.1.jar"
+hash = "6b4a5e43dd69142f515d147d04a874d7a720502c42b04c399c3f1ae91b1bdd0e"
+
+[[files]]
+file = "mods/advmap-0.4.1.jar"
+hash = "2bfbeb0b466eae189ffd7b8dba36552f5a5da7de3e790d47879e0db0bf65df21"
+
+[[files]]
+file = "mods/advquest-0.2.6.jar"
+hash = "73550ccc2b3c026c9e1da7dce9fe660e27ac287366b34bd27d1db3cc23b92e1e"
+
+[[files]]
+file = "mods/advstuff-0.86.5.jar"
+hash = "4e9750db011456f113241140b5eb5b000a12cb267c6bc0c95d80b611b8232753"
+
+[[files]]
+file = "mods/architectury.pw.toml"
+hash = "59dc1e686022676e1834b1b8b0fc62991325fcdf960b95d659eb1e44aee5291b"
+metafile = true
+
+[[files]]
+file = "mods/bobby-reneoforged.pw.toml"
+hash = "6dd71177476dae12dcc5cbeeda9eec36f020926a9bab6a6065bf59613701b94a"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "41f0b80cc8a8b983eb04f56f8834551cebbb4c869ff62f59c31471d445a5a627"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "11e5787b803246751da8491db9b2beed21328dffa3828b23793fff4a87505517"
+metafile = true
+
+[[files]]
+file = "mods/cwb.pw.toml"
+hash = "b5b6cf2119a7bad35cad048daf60b106a9b0f5bf68826f3828f6961a0acfbc92"
+metafile = true
+
+[[files]]
+file = "mods/highlighter.pw.toml"
+hash = "3094294b94ad63c91d6490bc1d9e243df257a5c67e9947b4a2ba4f0e074ca49c"
+metafile = true
+
+[[files]]
+file = "mods/iceberg.pw.toml"
+hash = "a2fbecad69fcbff54919864ea8b95e54d140a1a2c637d73307fb366e76066fe6"
+metafile = true
+
+[[files]]
+file = "mods/immersivehotbar.pw.toml"
+hash = "21cb116d79680536555efbd8c0ae9f0bec96371cbe7062b9321cf66a69ca32ab"
+metafile = true
+
+[[files]]
+file = "mods/immersiveui.pw.toml"
+hash = "71d1d20d2d928d5f0b626cde55acf78a68d7bc4c0889c621218d899e4d2ab987"
+metafile = true
+
+[[files]]
+file = "mods/octolib.pw.toml"
+hash = "9c9665b91251ca8959cad4419b4be963f478735390c092052cc779d08547fa7a"
+metafile = true
+
+[[files]]
+file = "mods/particlerain.pw.toml"
+hash = "160a87e9022270821886e9e3de9c0216e8d9d847b8a33564b58248fcdda1a052"
+metafile = true
+
+[[files]]
+file = "mods/pickupnotifier.pw.toml"
+hash = "a314c1fa56698bd40fec63cef2ec3b3e8eaad878ab0b5938580186b6fbd20e8c"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-lib.pw.toml"
+hash = "fb510269889138ddc74c935178b4633e38bb3ec0e953a4a0ca52f17028859ce6"
+metafile = true
+
+[[files]]
+file = "mods/puzzleslib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "231ac797e4dd317a9ffc080d3be9eb9b0846fbfdd1629083eb7f846c22f0efe7"
+metafile = true
+
+[[files]]
+file = "mods/waveycapes.pw.toml"
+hash = "2c5c35733bea358724c9464c52da6d807fad2b262760b12e9e0e5d90f0e35582"
+metafile = true
+
+[[files]]
+file = "mods/yet-another-config-lib-v3.pw.toml"
+hash = "b7cf8c80f3b42ef8637d3c2c6fed88e1c5ff07e0bdc73dd47ecb652a54bd7324"
+metafile = true
