@@ -1,12 +1,12 @@
 name = "A.D.V III"
 author = "Dairon"
-version = "2026.12.06-0051"
+version = "2026.12.06-1557"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "01f3932b5c353aad32485c86dd745589bb7c88c5f21d158733a2be37570a0fc9"
+hash = "ae6421fdd09fe0c38513ed2d6dddbfd77d7eef08f9bc86b6940ab691c40a3d91"
 
 [versions]
 minecraft = "1.21.1"
