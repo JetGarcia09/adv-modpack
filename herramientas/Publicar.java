@@ -19,7 +19,7 @@ import java.util.zip.ZipOutputStream;
  */
 public class Publicar {
 
-    static final List<String> ADV = List.of("advcore", "advhearts", "advlog", "advquest", "advstuff", "advmap", "advarmor", "advbank");
+    static final List<String> ADV = List.of("advcore", "advhearts", "advlog", "advquest", "advstuff", "advmap", "advarmor", "advbank", "advnpc");
     static final Pattern ADV_JAR = Pattern.compile("^(" + String.join("|", ADV) + ")-[^/\\\\]*\\.jar$");
 
     static Path root;
