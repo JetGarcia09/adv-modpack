@@ -112,39 +112,39 @@ preserve = true
 
 [[files]]
 file = "mods/advarmor-0.1.3.jar"
-hash = "9ba4fcff485577d15b114db61f28c0b0a4cd2c71cbb1b7978a95cea321dbfc1d"
+hash = "40eeee2ccf70953fe25e684bc51b33c00ab57b4aca10c7f37a4f8171de024357"
 
 [[files]]
 file = "mods/advbank-0.2.4.jar"
-hash = "4db3c0335f6a83534591554d033af37a627b45faa8a88889bd1fe9de82ec5ebf"
+hash = "ec36741343dc04f733796cb3484115213c9b3cb9a22bfd16451ea02b733e16e8"
 
 [[files]]
-file = "mods/advcore-1.13.0.jar"
-hash = "5de81c279a9d88668786994395ad2257b2ed36fa6aa562d85fdc73f7a49b8e61"
+file = "mods/advcore-1.14.1.jar"
+hash = "504e00a9c21061d52639cb95679cb8a71007132c1409cc8309630f561933e677"
 
 [[files]]
 file = "mods/advhearts-0.6.3.jar"
-hash = "305ef294b7d42d33df4b67df27305ff72473768512978a99dd46ccefc9573259"
+hash = "cbeabaf773b67c1d23327793e8268be03dc0f79e13f16a9ddce3247a50982524"
 
 [[files]]
 file = "mods/advlog-0.16.2.jar"
-hash = "0239e8d6c8fa3cdd405516d997005efa4691c13ff76371a47f0af9666cc73ea8"
+hash = "66d5e8939ac9b5b710c49e3936d7169d91551ee962c7e530406778b1ce4f8e07"
 
 [[files]]
 file = "mods/advmap-0.4.1.jar"
-hash = "5945ac3aff5909241ccd68d0e6f4a4cd461673bf0ceca28e1d615b7fa6b0c38c"
+hash = "c90599833f6c260c63d4423ac93ba8e957b84381981a05713508ef66427ee5e7"
 
 [[files]]
 file = "mods/advnpc-0.3.5.jar"
-hash = "a325bbb8f8cbf9bdfd202814a2a7d735917a5fa4a961a1256f15c5a5486df957"
+hash = "26744bbd59c48b766f07ab4c925967941e2331f2da06fae0597237a12cb3e38d"
 
 [[files]]
 file = "mods/advquest-0.2.6.jar"
-hash = "33283c414cc0720bc944a9cd66827a8859cc8e3323e0664c80baf120cc100c35"
+hash = "fc23ef2b1a495435d75a95d5e0daf2a5f77a518b9eb9960b658cf64436ae773d"
 
 [[files]]
-file = "mods/advstuff-0.99.1.jar"
-hash = "6f03fa31b5d662b304171ad1e693e986fb6cbc9040aa9ce9c47c351dbc21e0ba"
+file = "mods/advstuff-0.99.2.jar"
+hash = "25b4e6480d9e1741e9cc48cfd12966b613f9298c548556e02d3d3da0f231cb0f"
 
 [[files]]
 file = "mods/architectury.pw.toml"
